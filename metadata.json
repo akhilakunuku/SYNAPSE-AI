@@ -1,0 +1,6 @@
+{
+  "name": "AI Productivity Companion",
+  "description": "An intelligent AI-powered productivity coach and task companion that assists with planning, prioritizing, breaking down, and completing tasks before deadlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
